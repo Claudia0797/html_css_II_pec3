@@ -6,6 +6,8 @@
 // import 'some-node-module';
 // import SomeModule from 'some-node-module';
 
+import "../styles/tailwind.css";
+
 /**
  * Write any other JavaScript below
  */

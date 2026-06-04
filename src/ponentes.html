@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <link rel="shortcut icon" href="./assets/images/favicon.ico" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss" />
+    <!-- do not remove this line! -->
+    <title>Ponentes</title>
+</head>
+
+<body>
+    <include src="./views/header.html"></include>
+
+    <main class="speakers">
+        <!-- <h1 class="speakers__title">Ponentes Invitados</h1> -->
+
+        <!-- Componente Título -->
+        <include src="./views/section-title.html" title="Ponentes Invitados"
+            subtitle="Conoce a los artesanos participantes" />
+
+        <div class="flex flex-wrap gap-2 py-2 w-80 mx-auto">
+            <!-- CARDS -->
+            <include src="./views/ponente-card.html" image="assets/images/ponente-1.jpg?width=800"
+                imageWebp="assets/images/ponente-1.jpg?as=webp&width=800" name="Martín Carpintero"
+                description="Maestro ebanista especializado en técnicas del siglo XVIII." link="#" />
+
+            <include src="./views/ponente-card.html" image="assets/images/ponente-2.jpg?width=800"
+                imageWebp="assets/images/ponente-2.jpg?as=webp&width=800" name="Lucía Méndez"
+                description="Tejedora de Historias..." link="#" />
+
+            <include src="./views/ponente-card.html" image="assets/images/ponente-2.jpg?width=800"
+                imageWebp="assets/images/ponente-2.jpg?as=webp&width=800" name="Lucía Méndez"
+                description="Tejedora de Historias..." link="#" />
+
+            <include src="./views/ponente-card.html" image="assets/images/ponente-2.jpg?width=800"
+                imageWebp="assets/images/ponente-2.jpg?as=webp&width=800" name="Lucía Méndez"
+                description="Tejedora de Historias..." link="#" />
+
+            <include src="./views/ponente-card.html" image="assets/images/ponente-2.jpg?width=800"
+                imageWebp="assets/images/ponente-2.jpg?as=webp&width=800" name="Lucía Méndez"
+                description="Tejedora de Historias..." link="#" />
+
+            <include src="./views/ponente-card.html" image="assets/images/ponente-2.jpg?width=800"
+                imageWebp="assets/images/ponente-2.jpg?as=webp&width=800" name="Lucía Méndez"
+                description="Tejedora de Historias..." link="#" />
+        </div>
+    </main>
+    <include src="./views/footer.html"></include>
+    <script type="module" src="./assets/scripts/main.js"></script>
+    <!-- do not remove this line! -->
+</body>
+
+</html>

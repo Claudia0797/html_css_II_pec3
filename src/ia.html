@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cooking Contest 2024</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav">
+            <div class="logo">Cooking contest 2024 edition</div>
+
+            <nav>
+                <ul class="menu">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">The contest</a></li>
+                    <li><a href="#">Recipes</a></li>
+                    <li><a href="#" class="active">Contestants</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container">
+                <h1>Contestants</h1>
+                <p>
+                    This section describes the recipes of the best contestants
+                </p>
+            </div>
+        </section>
+
+        <section class="banner container">
+            <img src="images/food-table.jpg" alt="Contest recipes">
+        </section>
+
+        <section class="recipes">
+            <div class="container">
+
+                <div class="section-header">
+                    <h2>The recipes</h2>
+                    <p>These are the recipes of the best contestants</p>
+                </div>
+
+                <div class="cards">
+
+                    <article class="card">
+                        <h3>Cajun seafood pasta</h3>
+
+                        <div class="author">
+                            <img src="images/john.jpg" alt="John Cooper">
+                            <div>
+                                <h4>John Cooper</h4>
+                                <p>
+                                    This Cajun seafood pasta recipe is a hot one,
+                                    but delicious!
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <h3>Cedar planked salmon</h3>
+
+                        <div class="author">
+                            <img src="images/marta.jpg" alt="Marta Alonso">
+                            <div>
+                                <h4>Marta Alonso</h4>
+                                <p>
+                                    Salmon reaches its full potential when it's
+                                    grilled on top of a cedar plank.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <h3>Poulet au vinaigre</h3>
+
+                        <div class="author">
+                            <img src="images/mary.jpg" alt="Mary Ann Stones">
+                            <div>
+                                <h4>Mary Ann Stones</h4>
+                                <p>
+                                    Irresistible chicken, cooked with vinegar.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner footer-content">
+
+            <div class="footer-brand">
+                <h3>Cooking contest 2024 edition</h3>
+
+                <div class="socials">
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <nav aria-labelledby="recipes-title">
+                <h4 id="recipes-title">Recipes</h4>
+
+                <ul>
+                    <li>
+                        <a href="/recipes/cajun-seafood-pasta">
+                            Cajun seafood pasta
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/recipes/cedar-planked-salmon">
+                            Cedar planked salmon
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/recipes/poulet-au-vinaigre">
+                            Poulet au vinaigre
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav aria-labelledby="contestants-title">
+                <h4 id="contestants-title">Contestants</h4>
+
+                <ul>
+                    <li><a href="/contestants/john-cooper">John Cooper</a></li>
+                    <li><a href="/contestants/marta-alonso">Marta Alonso</a></li>
+                    <li><a href="/contestants/mary-ann-stones">Mary Ann Stones</a></li>
+                </ul>
+            </nav>
+
+            <nav aria-labelledby="editions-title">
+                <h4 id="editions-title">Contest editions</h4>
+
+                <ul>
+                    <li><a href="/2024">2024</a></li>
+                    <li><a href="/2023">2023</a></li>
+                    <li><a href="/2022">2022</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>

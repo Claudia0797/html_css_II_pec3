@@ -1,0 +1,19 @@
+<article class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-lg">
+    <div class="aspect-[4/3] overflow-hidden md:w-48 md:flex-shrink-0">
+        <picture>
+            <source srcset="{{imageWebp}}" type="image/webp" />
+
+            <img src="{{image}}" alt="{{name}}" class="h-full w-full object-cover" />
+        </picture>
+    </div>
+
+    <div class="p-6">
+        <h2 class="mb-2 text-xl font-semibold">{{name}}</h2>
+
+        <p class="text-sm text-slate-600">{{description}}</p>
+
+        <div class="mt-4">
+            <a class="btn-outline" href="{{link}}"> Ver perfil </a>
+        </div>
+    </div>
+</article>
