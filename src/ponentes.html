@@ -11,41 +11,65 @@
     <title>Ponentes</title>
 </head>
 
-<body>
+<body class="color-fondo">
     <include src="./views/header.html"></include>
 
-    <main class="speakers">
-        <!-- <h1 class="speakers__title">Ponentes Invitados</h1> -->
+    <main>
 
         <!-- Componente Título -->
-        <include src="./views/section-title.html" title="Ponentes Invitados"
-            subtitle="Conoce a los artesanos participantes" />
+        <include src="views/section-title.html" locals='{
+            "title": "Ponentes Invitados"
+            }'></include>
 
-        <div class="flex flex-wrap gap-2 py-2 w-80 mx-auto">
+        <div class="speakers__reticula">
             <!-- CARDS -->
-            <include src="./views/ponente-card.html" image="assets/images/ponente-1.jpg?width=800"
-                imageWebp="assets/images/ponente-1.jpg?as=webp&width=800" name="Martín Carpintero"
-                description="Maestro ebanista especializado en técnicas del siglo XVIII." link="#" />
+            <include src="views/card.html" locals='{
+                  "image": "assets/images/ponente-1.jpg?width=800",
+                  "imageWebp": "assets/images/ponente-1.jpg?as=webp&width=800",
+                  "name": "Martín Carpintero",
+                  "description": "Maestro ebanista especializado en técnicas del siglo XVIII.",
+                  "link": "#"
+                }'></include>
 
-            <include src="./views/ponente-card.html" image="assets/images/ponente-2.jpg?width=800"
-                imageWebp="assets/images/ponente-2.jpg?as=webp&width=800" name="Lucía Méndez"
-                description="Tejedora de Historias..." link="#" />
+            <include src="views/card.html" locals='{
+                  "image": "assets/images/ponente-2.jpg?width=800",
+                  "imageWebp": "assets/images/ponente-2.jpg?as=webp&width=800",
+                  "name": "Lucía Méndez",
+                  "description": "Tejedora de Historias. Artista textil centrada en la recuperación de telares manuales y tintes orgánicos de plantas.",
+                  "link": "#"
+                }'></include>
 
-            <include src="./views/ponente-card.html" image="assets/images/ponente-2.jpg?width=800"
-                imageWebp="assets/images/ponente-2.jpg?as=webp&width=800" name="Lucía Méndez"
-                description="Tejedora de Historias..." link="#" />
+            <include src="views/card.html" locals='{
+                  "image": "assets/images/ponente-3.jpg?width=800",
+                  "imageWebp": "assets/images/ponente-3.jpg?as=webp&width=800",
+                  "name": "Marcos Sanchís",
+                  "description": "Ebanista Contemporáneo. Diseñador de mobiliario que fusiona la madera maciza con resinas ecológicas y metal.",
+                  "link": "#"
+                }'></include>
 
-            <include src="./views/ponente-card.html" image="assets/images/ponente-2.jpg?width=800"
-                imageWebp="assets/images/ponente-2.jpg?as=webp&width=800" name="Lucía Méndez"
-                description="Tejedora de Historias..." link="#" />
+            <include src="views/card.html" locals='{
+                  "image": "assets/images/ponente-4.jpg?width=800",
+                  "imageWebp": "assets/images/ponente-4.jpg?as=webp&width=800",
+                  "name": "Cristina Gamarra",
+                  "description": "Maestra Ceramista. Especialista en técnicas de torno japonés y esmaltes naturales extraídos de minerales locales.",
+                  "link": "#"
+                }'></include>
 
-            <include src="./views/ponente-card.html" image="assets/images/ponente-2.jpg?width=800"
-                imageWebp="assets/images/ponente-2.jpg?as=webp&width=800" name="Lucía Méndez"
-                description="Tejedora de Historias..." link="#" />
+            <include src="views/card.html" locals='{
+                  "image": "assets/images/ponente-5.jpg?width=800",
+                  "imageWebp": "assets/images/ponente-5.jpg?as=webp&width=800",
+                  "name": "Javier Ruiz",
+                  "description": "Orfebre y Joyero. Explora la geometría sagrada a través de la manipulación de metales reciclados y piedras preciosas.",
+                  "link": "#"
+                }'></include>
 
-            <include src="./views/ponente-card.html" image="assets/images/ponente-2.jpg?width=800"
-                imageWebp="assets/images/ponente-2.jpg?as=webp&width=800" name="Lucía Méndez"
-                description="Tejedora de Historias..." link="#" />
+            <include src="views/card.html" locals='{
+                  "image": "assets/images/ponente-6.jpg?width=800",
+                  "imageWebp": "assets/images/ponente-6.jpg?as=webp&width=800",
+                  "name": "Sofía Valls",
+                  "description": "Maestra del Cuero. Creadora de accesorios funcionales utilizando técnicas de curtido vegetal libres de químicos.",
+                  "link": "#"
+                }'></include>
         </div>
     </main>
     <include src="./views/footer.html"></include>

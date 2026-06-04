@@ -1,0 +1,51 @@
+/* COMPONENTES PERSONALIZADOS CON TAILWIND */
+
+.btn-primary {
+  @apply inline-block px-6 py-4 rounded-md bg-black text-white text-sm font-semibold tracking-wider transition-all duration-300 hover:bg-[#6e3511] hover:shadow-lg;
+}
+
+.speakers__reticula {
+  @apply mx-auto grid w-4/5 grid-cols-1 gap-8 py-8 lg:grid-cols-2;
+}
+
+.speakers-grid {
+  @apply flex flex-wrap gap-8 py-8 w-4/5 mx-auto;
+}
+
+.speaker-container {
+  @apply w-full;
+
+  flex: 1 1 400px;
+  container-type: inline-size;
+  container-name: card-wrapper;
+}
+
+.speaker-card {
+  @apply flex flex-col bg-white border border-gray-300;
+}
+
+.speaker-card__media img {
+  @apply w-full object-cover aspect-square;
+}
+
+.speaker-card__body {
+  @apply p-6;
+}
+
+@container card-wrapper (min-width: 500px) {
+  .speaker-card {
+    @apply flex-row items-center gap-4;
+  }
+
+  .speaker-card__media {
+    flex: 0 0 200px;
+  }
+
+  .speaker-card__body {
+    @apply text-left;
+  }
+}
+
+.section-title {
+  @apply uppercase text-center mt-8 mb-4 leading-none text-[2.5rem] font-semibold;
+}
